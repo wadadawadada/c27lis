@@ -1,6 +1,6 @@
-# c25bue
+# c27lis
 
-Public repository of the code for the 2025 Web3Privacy Now Congress held in Mumbai -  built with simple web-standard HTML and CSS
+Public repository of the code for the 2027 Web3Privacy Now Cypherpunk Congress (Lisbon, October 2027) -  built with simple web-standard HTML and CSS
 
 ## CONTENTS
 
@@ -143,7 +143,7 @@ The `/schedule/` page shows the congress agenda as a filterable list, built the 
 ## COMMENTS
 
 - This repository is automatically deployed on Github Pages 
-- The website has a unique subdomain: [c25bue.web3privacy.info](https://c25bue.web3privacy.info/)
+- The website has a unique subdomain: [c27lis.web3privacy.info](https://c27lis.web3privacy.info/)
 - [congress.web3privacy.info](https://congress.web3privacy.info/) redirects to this deployment
  
 ## LICENSE
