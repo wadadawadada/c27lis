@@ -1,0 +1,950 @@
+[
+  {
+    "id": "main-stage-2-opening",
+    "title": "Doors are opened",
+    "description": "",
+    "descriptionFull": "",
+    "stage": "Shreya Singhal",
+    "format": "Talk",
+    "startTime": "09:30",
+    "endTime": "10:00",
+    "date": "2026-11-02",
+    "backgroundImage": "",
+    "backgroundImageSize": "540px",
+    "speakers": [
+      {
+        "id": "audrey-tang"
+      }
+    ]
+  },
+  {
+    "id": "second-6-0xbow",
+    "title": "CROPS 2026: test ground",
+    "description": "",
+    "descriptionFull": "",
+    "stage": "Puttaswamy",
+    "format": "Talk",
+    "startTime": "17:25",
+    "endTime": "18:00",
+    "date": "2026-11-02",
+    "backgroundImage": "",
+    "backgroundImageSize": "540px",
+    "speakers": [
+      {
+        "id": "tur-tyhyi"
+      },
+      {
+        "id": "iva"
+      },
+      {
+        "id": "mykola-siusko"
+      }
+    ]
+  },
+    {
+    "id": "second-6-0xbow",
+    "title": "Privacy 2.0",
+    "description": "",
+    "descriptionFull": "",
+    "stage": "Puttaswamy",
+    "format": "Talk",
+    "startTime": "17:05",
+    "endTime": "17:25",
+    "date": "2026-11-02",
+    "backgroundImage": "",
+    "backgroundImageSize": "540px",
+    "speakers": [
+      {
+        "id": "mike-mccabe"
+      }
+    ]
+  },
+  {
+    "id": "main-stage-3-cultural-start-music-band",
+    "title": "Cultural opening with Yalgaar Sanskrutik Manch",
+    "description": "Musical collective amplifying Dalit histories (caste discrimination) and marginalised voices through storytelling, performance and cultural expression.",
+    "descriptionFull": "",
+    "stage": "Shreya Singhal",
+    "format": "Performance",
+    "startTime": "10:00",
+    "endTime": "10:30",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "yalgaar-sanskrutik-manch"
+      }
+    ]
+  },
+  {
+    "id": "main-stage-10-cpj",
+    "title": "Watched, Threatened, Disconnected: Journalists on Digital Frontlines",
+    "description": "Drawing on the Committee to Protect Journalists’ work documenting threats to press freedom, this talk explores the challenges journalists face in the digital age, from surveillance and internet shutdowns to gendered online threats and the escalation of online abuse into offline violence.",
+    "descriptionFull": "",
+    "stage": "Shreya Singhal",
+    "format": "Talk",
+    "startTime": "16:25",
+    "endTime": "16:50",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "kunal-majumder"
+      }
+    ]
+  },
+  {
+    "id": "main-stage-4-formal-start-w3pn",
+    "title": "Web3Privacy Now opening speech",
+    "description": "Welcome to the Festival of Digital Rights. Stay curious. Be open-minded. Listen to diverse voices in the room. Let collective freedom flourish.",
+    "descriptionFull": "",
+    "stage": "Shreya Singhal",
+    "format": "Session",
+    "startTime": "10:30",
+    "endTime": "10:45",
+    "date": "2026-11-02",
+    "backgroundImage": "img/features/3.webp",
+    "backgroundImageSize": "110%",
+    "speakers": [
+      {
+        "id": "kieran-mesquita"
+      },
+      {
+        "id": "pg"
+      },
+      {
+        "id": "mykola-siusko"
+      }
+    ]
+  },
+    {
+    "id": "main-stage-3-opening",
+    "title": "Opening",
+    "description": "Special Opening Message by Audrey Tang",
+    "descriptionFull": "",
+    "stage": "Shreya Singhal",
+    "format": "Talk",
+    "startTime": "10:45",
+    "endTime": "10:50",
+    "date": "2026-11-02",
+    "backgroundImage": "img/features/6.webp",
+    "backgroundImageSize": "540px",
+    "speakers": [
+      {
+        "id": "audrey-tang"
+      }
+    ]
+  },
+  {
+    "id": "stage-2-3-sasha-shilina-x-paradigm",
+    "title": "Lethe Machina: Privacy When Nothing Fades",
+    "description": "Privacy engineering governs disclosure; it is far weaker at governing what follows, when traces remain searchable, inferable, executable, and reusable. Drawing on philosophies of memory, oblivion, and the archive, Lethe Machina treats blockchain as both cemetery and temple: an ossuary of active decisions and a programmable space for dormancy, closure, and release. It introduces Lethean gradients—fading, sealing, contextual expiry, and bounded influence—and translates them into a Lethean Readiness Framework for testing whether systems can bind traces to context, let their force decay, make reactivation accountable, and govern what survives deletion. Can privacy preserve evidence without allowing the past to govern indefinitely?",
+    "descriptionFull": "Cypherpunk privacy has largely been organised around disclosure, secrecy, and control. The Sapphirepunk Manifesto reframed privacy as a condition of relation. Lethe Machina adds the temporal question of how long past relations and traces should retain power. Drawing on Ricœur’s philosophy of forgetting, Stiegler’s tertiary retention, Ernst and Chun’s computational temporality, Derrida’s archive, and Mbembe’s necropolitics, the talk describes digital memory as a loss of thresholds between the active, archival, dormant, and socially finished.",
+    "stage": "Puttaswamy",
+    "format": "Talk",
+    "startTime": "10:45",
+    "endTime": "11:05",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "sasha-shilina"
+      }
+    ]
+  },
+  {
+    "id": "main-stage-5-digital-divide-osama-mansar",
+    "title": "Why Tech Leaves People Behind",
+    "description": "Technology promises inclusion but leaves a deep traces of exclusion, divide, and perpetual violation of rights and privileges. The latest is AI and Digital Public Infrastructure - Osama Manzar brings 25 years of learnings of what’s the relationship between digital promises and poverty alleviation amidst AI as a confusing paradox.",
+    "descriptionFull": "Technology promises inclusion but leaves a deep traces of exclusion, divide, and perpetual violation of rights and privileges. The latest is AI and Digital Public Infrastructure - Osama Manzar brings 25 years of learnings of what’s the relationship between digital promises and poverty alleviation amidst AI as a confusing paradox.",
+    "stage": "Shreya Singhal",
+    "format": "Talk",
+    "startTime": "10:50",
+    "endTime": "11:15",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "osama-manzar"
+      }
+    ]
+  },
+  {
+    "id": "foss-2-nodes",
+    "title": "What does Web3 Privacy mean in an agentic world?",
+    "description": "Ethereum privacy requires more than hiding a transaction’s contents. The infrastructure must also protect what users read—balances, addresses, contracts—and prevent their network identity from being linked to those requests or their transaction submissions",
+    "descriptionFull": "Ethereum privacy requires more than hiding a transaction’s contents. The infrastructure must also protect what users read—balances, addresses, contracts—and prevent their network identity from being linked to those requests or their transaction submissions. This talk explores how private reads, privacy-preserving transaction submission, and a distributed network of independent node operators can make privacy part of everyday wallet UX. Then we extend that foundation to AI agents. If an agent exposes your intent while reasoning, querying data, or building a transaction, a private wallet cannot undo the leak. How can we preserve privacy throughout that process while enforcing explicit security checks before signing? From wallets to agents, we explore what it takes to make private UX future-proof",
+    "stage": "FOSS Zone",
+    "format": "Talk",
+    "startTime": "11:00",
+    "endTime": "11:30",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "pol-lanski"
+      }
+    ]
+  },
+  {
+    "id": "stage-2-sebastian-burgel-vpn",
+    "title": "You can't trust your VPN",
+    "description": "Why conventional VPNs fail to separate your identity from your online activity, and how decentralized VPNs or mixnets could fulfil that promise.",
+    "descriptionFull": "VPNs are built on the promise that you can break the link between who you are (your IP) and what you're doing (your online activity). This is fundamental to online privacy, and over a billion users pay $70bn annually for these services. There's just one problem: no legacy VPN can keep this promise. In fact, most make the situation worse.\n\nThis talk will explain why that matters, how decentralized VPNs or mixnets can finally live up to the promise, and why everyone can benefit from a web3 approach: users, builders and even regulators.",
+    "stage": "Puttaswamy",
+    "format": "Talk",
+    "startTime": "11:05",
+    "endTime": "11:25",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "sebastian-burgel"
+      }
+    ]
+  },
+  {
+    "id": "main-stage-6-cypherpunk-match-kurt-opsahl",
+    "title": "Protecting the Tools that Protect Our Rights",
+    "description": "When society at large can't or won't stop the spread of ubiquitous surveillance, we need strong privacy technologies that return control and autonomy to users. Yet some of these tools, and the people who build and run them, have come under legal attack. Come learn about these legal threats and how to protect our right to build the tools we need, by practical steps and by working together to create the legal policy space necessary for a free society.",
+    "descriptionFull": "When society at large can't or won't stop the spread of ubiquitous surveillance, we need strong privacy technologies that return control and autonomy to users. Yet some of these tools, and the people who build and run them, have come under legal attack. Come learn about these legal threats and how to protect our right to build the tools we need, by practical steps and by working together to create the legal policy space necessary for a free society.",
+    "stage": "Shreya Singhal",
+    "format": "Session",
+    "startTime": "11:15",
+    "endTime": "11:45",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "kurt-opsahl"
+      }
+    ]
+  },
+  {
+    "id": "foss-3-degoogle-journey",
+    "title": "My Ongoing Escape: De-Googling Your Life and Your AI",
+    "description": "Two escapes, one problem: Bob Summerwill shares his ongoing escape from Google and AI, with practical steps to start your own escape tonight.",
+    "descriptionFull": "Two escapes, one problem.\nEscape #1, Google.\nEscape #2, the AI.\nStart your escape tonight.",
+    "stage": "FOSS Zone",
+    "format": "Workshop",
+    "startTime": "11:30",
+    "endTime": "12:00",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "bob-summerwill"
+      }
+    ]
+  },
+  {
+    "id": "main-stage-7-isha-suri-x-ai",
+    "title": "The Winners and Losers of the AI Race: A View from the Stack",
+    "description": "Isha Suri examines power and dependency across the AI stack, and whether open-source AI, local models and alternative cloud infrastructure can redistribute power.",
+    "descriptionFull": "Isha Suri examines the political economy of AI infrastructure: where power accumulates across the stack, how dependencies are created and reinforced, and what this means for building alternatives. Drawing on research into cloud infrastructure and AI market power, she explores cloud credits, partnerships, switching costs and vertical integration. The talk considers open-source and local AI, open cloud infrastructure, public or shared compute, and different models of ownership and governance, asking whether these alternatives can redistribute power when the underlying infrastructure remains concentrated.",
+    "stage": "Shreya Singhal",
+    "format": "Session",
+    "startTime": "11:45",
+    "endTime": "12:15",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "isha-suri"
+      }
+    ]
+  },
+  {
+    "id": "foss-4-fossify",
+    "title": "Fossify yourself for privacy and security",
+    "description": "There is no excuse anymore: FOSS alternatives are not just more private and secure but also becoming more practical than their proprietary counterparts. Come to discuss alternative apps, operating systems, open hardware and all your tips on how to live on a Free software only diet!",
+    "descriptionFull": "There is no excuse anymore: FOSS alternatives are not just more private and secure but also becoming more practical than their proprietary counterparts. Come to discuss alternative apps, operating systems, open hardware and all your tips on how to live on a Free software only diet!",
+    "stage": "FOSS Zone",
+    "format": "Workshop",
+    "startTime": "12:00",
+    "endTime": "12:30",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "mario-havel"
+      }
+    ]
+  },
+  {
+    "id": "main-stage-14-zac-aztec-jordi-baylina-x-zisk",
+    "title": "Post Quantum Cryptography: reality check in 2026",
+    "description": "Cryptography heavyweight will disscuss the state of cryptography in 2026",
+    "descriptionFull": "There's a lot of panic within cryptography scene: will AI break reliable cryptographic schemas? How far we are before Post-Quantum computers will break everything. Myths vs Practical cryptographic knowledge.",
+    "stage": "Shreya Singhal",
+    "format": "Session",
+    "startTime": "12:15",
+    "endTime": "12:45",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "zac-williamson"
+      },
+      {
+        "id": "jordi-baylina"
+      }
+    ]
+  },
+  {
+    "id": "main-stage-15-zac-aztec-jordi-baylina-x-zisk",
+    "title": "Post Quantum Cryptography: reality check in 2026",
+    "description": "Cryptography heavyweight will disscuss the state of cryptography in 2026",
+    "descriptionFull": "There's a lot of panic within cryptography scene: will AI break reliable cryptographic schemas? How far we are before Post-Quantum computers will break everything. Myths vs Practical cryptographic knowledge.",
+    "stage": "Shreya Singhal",
+    "format": "Session",
+    "startTime": "17:20",
+    "endTime": "17:40",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "zac-williamson"
+      },
+      {
+        "id": "jordi-baylina"
+      }
+    ]
+  },
+  {
+    "id": "shreya-6-prasan",
+    "title": "Special message from Pranesh Prakash",
+    "description": "",
+    "descriptionFull": "",
+    "stage": "Shreya Singhal",
+    "format": "Talk",
+    "startTime": "12:45",
+    "endTime": "12:50",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "pranesh-prakash"
+      }
+    ]
+  },
+  {
+    "id": "foss-5-walkaway-test",
+    "title": "Post-quantum collaboration",
+    "description": "The basics of post-quantum cryptography and how it applies to privacy and security in collaborative files and apps.",
+    "descriptionFull": "End-to-end encryption (e2ee) gave us a way to gain privacy and security in online collaboration even while most of us were dependent on centralized third parties for these same activities. While e2ee remains far from ubiquitous, the privacy & security frontier has yet again moved due to quantum computers, and it carries with it the same issues that e2ee had: complexity. This talk will cover some of the basics of post-quantum cryptography and how we apply it to Multiplayer Collaboration files & apps. Post Quantum Collaboration is a made-up concept that we'll be unveiling in a light way in Nov with peers, anons, and friends :))",
+    "stage": "FOSS Zone",
+    "format": "Talk",
+    "startTime": "12:30",
+    "endTime": "13:00",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "vijay-krishnavanshi"
+      }
+    ]
+  },
+  {
+    "id": "stage-2-9-ai-harm-baarish-x-tattle-mod-uma-x-rati-foundation-2-other-participants",
+    "title": "Reimagining AI to address the harms inherent in its design",
+    "description": "Panel will feature academic and practicing experts who are working on evaluating AI models and making them safer. The panel will discuss the specific ways in which the development of foundational AI models is leading to repetitive instances of harms such as NCII, misinformation, etc. Secondly, we will share some broad prescriptions for how these harms can be addressed in the short term and how AI systems must be redesigned to prevent these harms from proliferating.",
+    "descriptionFull": "",
+    "stage": "Puttaswamy",
+    "format": "Panel",
+    "startTime": "12:45",
+    "endTime": "13:10",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "baarish-aggarwal",
+        "sessionRole": "Moderator"
+      },
+      {
+        "id": "lavinia-nongbri",
+        "sessionRole": "Panelist"
+      },
+      {
+        "id": "Uma-Subramanian",
+        "sessionRole": "Panelist"
+      }
+    ]
+  },
+  {
+    "id": "main-stage-9-sflc-panel-on-cybercrime-prasanth-sugathan-x-sflc-hudson-jameson-x-certik-alexander-urbelis-x-ens",
+    "title": "Who Protects Us Online? Cybercrime, Digital Rights and the Fight for a Free and Secure Internet in India.",
+    "description": "As cyber scams cross messaging platforms, websites, banks and payment systems, victims face fragmented reporting, investigation and recovery processes. This panel examines how India can improve accountability and access to remedies while protecting encryption and digital rights, drawing the boundaries of legitimate surveillance, and making secure tools accessible to everyone.",
+    "descriptionFull": "As cyber scams cross messaging platforms, websites, banks and payment systems, victims face fragmented reporting, investigation and recovery processes. This panel examines how India can improve accountability and access to remedies while protecting encryption and digital rights, drawing the boundaries of legitimate surveillance, and making secure tools accessible to everyone.",
+    "stage": "Shreya Singhal",
+    "format": "Panel",
+    "startTime": "12:50",
+    "endTime": "13:15",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "prasanth-sugathan",
+        "sessionRole": "Panelist"
+      },
+      {
+        "id": "hudson-jameson",
+        "sessionRole": "Panelist"
+      },
+      {
+        "id": "srinivas-kodali",
+        "sessionRole": "Moderator"
+      },
+      {
+        "id": "alexander-urbelis",
+        "sessionRole": "Panelist"
+      }
+    ]
+  },
+  {
+    "id": "foss-6-cypherpunk-atlas",
+    "title": "Cypher Atlas, map of the cypherpunk movement",
+    "description": "Cypher Atlas maps the cypherpunk ecosystem using public sources, helping engineers, lawyers, researchers and communities find one another, understand their connections and make the movement easier to enter.",
+    "descriptionFull": "Most of the people this movement needs have never heard the word cypherpunk.\n\nHow do they get in? It is a question the movement does not ask itself.\n\nEngineers, lawyers, researchers solving the same problems under different names. Right now you find this movement by accident: the right podcast, the right person, the right conference.\n\nThe people already inside cannot see each other either. Five projects solve the same problem. One law takes all five, and they find out separately.\n\nCypher Atlas is a map of this ecosystem: who is here, what came out of what, and what is coming at it. Built entirely from public sources.\n\nThis movement built doors. All of them open from the inside. What happens when a movement that spent fifty years building tools for autonomy finally becomes easier to find, understand and enter?",
+    "stage": "FOSS Zone",
+    "format": "Talk",
+    "startTime": "13:00",
+    "endTime": "13:30",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "tur-tyhyi"
+      }
+    ]
+  },
+  {
+    "id": "stage-2-cypherpunk-roadmap-panel",
+    "title": "Cypherpunk or Junk: Grading Ethereum's Roadmap",
+    "description": "Thomas Thiery, Sebastian Bürgel, jimjim and cheeky-gorilla put Ethereum's roadmap on trial: which upgrades put more power in your hands?",
+    "descriptionFull": "There's a lot of talk in Ethereum-land about being cypherpunk, but does the roadmap actually reflect those values?\n\nJoin Thomas Thiery (Ethereum Foundation), Sebastian Bürgel (Gnosis / HOPR), jimjim (Warptoad) and cheeky-gorilla (Protocol Guild, moderator) as they put the roadmap on trial and judge the upgrades by how cypherpunk they are. Which ones put more power in your hands, and which ones put it in someone else's?\n\nExpect stubborn realism, hard tradeoffs, and no hand-waving. Zero technical knowledge required!",
+    "stage": "Puttaswamy",
+    "format": "Panel",
+    "startTime": "13:10",
+    "endTime": "13:35",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "thomas-thiery",
+        "sessionRole": "Panelist"
+      },
+      {
+        "id": "sebastian-burgel",
+        "sessionRole": "Panelist"
+      },
+      {
+        "id": "jimjim",
+        "sessionRole": "Panelist"
+      },
+      {
+        "id": "cheeky-gorilla",
+        "sessionRole": "Moderator"
+      }
+    ]
+  },
+  {
+    "id": "stage-2-AI-Data-Centers",
+    "title": "Feeding the Cloud: Data centers, knowledge and resistance in India",
+    "description": "Panel with gather activists that led mass mobilisation of people, award-winning investigative journalists, researchers and advocates of people-centric AI.",
+    "descriptionFull": "",
+    "stage": "Puttaswamy",
+    "format": "Panel",
+    "startTime": "11:45",
+    "endTime": "12:05",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "shripad-dharmadhikary",
+        "sessionRole": "Panelist"
+      },
+      {
+        "id": "sripath-roy-koganti",
+        "sessionRole": "Panelist"
+      },
+      {
+        "id": "deeksha-vanguru",
+        "sessionRole": "Panelist"
+      },
+      {
+        "id": "sushimita",
+        "sessionRole": "Moderator"
+      }
+    ]
+  },
+  {
+    "id": "main-stage-10-kyle-x-brave",
+    "title": "What it’s like to build products with cypherpunk principles",
+    "description": "In this talk I’ll cover the tradeoffs that come with building software that allows users to operate in a more secure, private, and self sovereign way. I’ll share my learnings and principles I use from working on the security, privacy, and Web3 teams at Brave browser so you too can help get cypherpunk software into the hands of more users.",
+    "descriptionFull": "In this talk, I'll cover in greater depth what I scratched the surface on in this blog post: https://kyledenhartog.com/recreating-web3-cross-origin-tracking/\n\nCome learn some of the ways wallets are reintroducing privacy problems that we've been spending years to fix in Web2 by improving the browser privacy model. As of today Web3 is on track to make the Web privacy model worse as we share our addresses with every new site we visit. This will only get worse as we work to unify chains and make the UX more seamless with Web3 domains turning our wallet addresses into our globally unique third party cookie.\n\nAfter defining the problem, I'll cover some techniques and principles we can use to redefine how wallets interact with sites and how we as developers can think differently about this problem and propagate it throughout the protocol, sites, and wallets that we're adding to Web2.",
+    "stage": "Shreya Singhal",
+    "format": "Session",
+    "startTime": "13:15",
+    "endTime": "13:40",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "kyle-den-hartog"
+      }
+    ]
+  },
+  {
+    "id": "stage-2-11-security-panel-srinivas-kodali-karan-saini-nisarga-adhikary",
+    "title": "Un-CERT-IN-ity of Cybersecurity in India",
+    "description": "Hot takes on Aadhaar, ERONET, voter delition, CERT-IN expempted under RTI & more",
+    "descriptionFull": "Experienced indian hacktivists will disscuss the state of cybersec in India going through many domains from identity, cyber insidents, and voting.",
+    "stage": "Puttaswamy",
+    "format": "Panel",
+    "startTime": "13:35",
+    "endTime": "14:05",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "srinivas-kodali"
+      },
+      {
+        "id": "karan-saini"
+      },
+      {
+        "id": "nisarga-adhikary"
+      }
+    ]
+  },
+  {
+    "id": "main-stage-11-aya-s-panel-on-funding-with-access-now-luminate",
+    "title": "Beyond Digital Rights: Building the Capacity to Shape Our Digital Future",
+    "description": "As surveillance, internet restrictions and AI reshape digital power, Access Now, and the Ethereum Foundation explore how to strengthen the capacity to shape our digital future. The panel examines local leadership, resilient institutions, cooperation between civil society and technology communities, and public-interest infrastructure built around privacy, security and freedom. It considers how funding, shared expertise and long-term institutional support can sustain this work and turn common priorities into practical collaboration.",
+    "descriptionFull": "As surveillance, internet restrictions and AI reshape digital power, Access Now, and the Ethereum Foundation explore how to strengthen the capacity to shape our digital future. The panel examines local leadership, resilient institutions, cooperation between civil society and technology communities, and public-interest infrastructure built around privacy, security and freedom. It considers how funding, shared expertise and long-term institutional support can sustain this work and turn common priorities into practical collaboration.",
+    "stage": "Shreya Singhal",
+    "format": "Panel",
+    "startTime": "13:40",
+    "endTime": "14:05",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "aya-miyaguchi"
+      },
+      {
+        "id": "faiz-naeem"
+      },
+      {
+        "id": "sam-de-silva"
+      }
+    ]
+  },
+  {
+    "id": "foss-8-dbrowser",
+    "title": "Browsing the User-Owned Internet",
+    "description": "An introduction and live demo of Freedom Browser, with built-in Swarm, IPFS, Radicle and Tor: sites no one can take down, names you own, and publishing without permission.",
+    "descriptionFull": "Today's internet is rented: platforms, registrars, app stores and gateways can switch you off.\n\nFreedom is an open-source browser where you become part of the network, with built-in Swarm, IPFS, Radicle and Tor.\n\nLive demo: sites no one can take down, names you own, publishing without permission.\n\nThe hard parts of building it, and what's next.\n\n10k downloads in 149 countries. Install it here and join in.",
+    "stage": "FOSS Zone",
+    "format": "Talk",
+    "startTime": "13:30",
+    "endTime": "14:10",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "meinhard-benn"
+      }
+    ]
+  },
+  {
+    "id": "second-nicolas",
+    "title": "Advancing Hardware Security & Cryptography",
+    "description": "Expect deep insights around how secure hardware can be built, if TEEs provide strong secure guarantees, PQ cryptography",
+    "descriptionFull": "",
+    "stage": "Puttaswamy",
+    "format": "Talk",
+    "startTime": "16:15",
+    "endTime": "16:40",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "nicolas-bacca"
+      }
+    ]
+  },
+  {
+    "id": "main-stage-12-ai-governance-it-for-change-abhineet-nayyar-x-it-for-change-vinaj-x-aapti-uma-x-rati-foundation-kurt-opsahl-x-ex-eff",
+    "title": "Governing for baselines | The material foundations of artificial intelligence supply chains",
+    "description": "Researchers and investigators examine the labour, data centres, and concentrated chip-and-cloud markets behind AI, and the need to engage with the political economy of the full stack.",
+    "descriptionFull": "Stepping away from the mainstream focus on AI redlines, both real and existential, this panel will instead deal with the very real supply chains that make up the 'AI' we know of and have come to use. From precarious labor that goes into training, curating, and using frontier models, to the resource-intensive data centers facing fierce pushback across the world, all the way to the concentrated chip-and-cloud markets, the AI supply chain shows how this intelligence is anything but artificial. In this panel, researchers and investigators across domains will present findings that reiterate this reality and establish the need to engage with the political economy of AI on multiple levels of the 'stack'.",
+    "stage": "Shreya Singhal",
+    "format": "Panel",
+    "startTime": "14:05",
+    "endTime": "14:30",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "abhineet-nayyar"
+      },
+      {
+        "id": "aditi-shah"
+      },
+      {
+        "id": "kurt-opsahl"
+      }
+    ]
+  },
+  {
+    "id": "stage-2-wallet-privacy-panel",
+    "title": "Privacy's last-mile problem: Wallets",
+    "description": "A panel on the practical hurdles to wallet privacy, from onchain and network-level privacy to Tor integration, private recovery and transaction leakage.",
+    "descriptionFull": "Privacy is finally being integrated in web3 wallets. It's a long road, and there are many practical hurdles left to solve. In this panel, we'll discuss what several wallets are doing to solve privacy's last-mile problem. From onchain privacy to network-level privacy, Tor integration, address and amount correlations, private wallet recovery, and dealing with the problem of intermediaries learning of your transaction before it gets onchain.\n\nSpeakers:\n@rsquare (Safe)\n@LucemansNL (Ethereum Foundation)\n@apoorveth (WalletChan)\n@sethforprivacy (Cake Wallet)\n@polymutex (moderator)",
+    "stage": "Puttaswamy",
+    "format": "Panel",
+    "startTime": "14:05",
+    "endTime": "14:35",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "rahul-rumalla",
+        "sessionRole": "Panelist"
+      },
+      {
+        "id": "seth-for-privacy",
+        "sessionRole": "Panelist"
+      },
+      {
+        "id": "robert-macwha",
+        "sessionRole": "Panelist"
+      },
+      {
+        "id": "apoorv",
+        "sessionRole": "Panelist"
+      },
+      {
+        "id": "polymutex",
+        "sessionRole": "Moderator"
+      }
+    ]
+  },
+  {
+    "id": "main-stage-13-vitalik-x-ef",
+    "title": "Post-AI privacy",
+    "description": "",
+    "descriptionFull": "",
+    "stage": "Shreya Singhal",
+    "format": "Session",
+    "startTime": "14:30",
+    "endTime": "15:00",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "vitalik-buterin"
+      }
+    ]
+  },
+  {
+    "id": "stage-2-14-mike-x-coincenter",
+    "title": "Against the criminalization of software development",
+    "description": "Michael Lewellen shares his lawsuit against the DOJ over the criminalization of software development, and why this fight matters for privacy and free expression. He’ll outline how cypherpunks can defend crypto freedoms and engage in local policy activism.",
+    "descriptionFull": "Michael Lewellen will discuss his lawsuit challenging the DOJ’s attempt to criminalize open-source software, a case with major implications for developers and privacy advocates. He’ll connect this battle to broader cypherpunk principles—free speech, code as expression, and resistance to surveillance—while offering concrete steps for activists to influence policy and protect crypto freedoms in their communities.",
+    "stage": "Puttaswamy",
+    "format": "Session",
+    "startTime": "15:50",
+    "endTime": "16:15",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "michael-lewellen"
+      }
+    ]
+  },
+  {
+    "id": "foss-11-practical-privacy",
+    "title": "More Like Ethereum, Less Like SaaS: Why Businesses Need Cypherpunk Systems",
+    "description": "Cypherpunk guarantees are valuable not because everyone wants to live a cypherpunk life, but because credible exit changes the behaviour of the systems people normally use. As businesses move payroll, treasury and payments on-chain, those guarantees become practical requirements. What happens when governance is captured, the founding team disappears, or an intermediary stops cooperating?\n\nPrivacy makes the problem concrete. The assets in a system can be recoverable, while losing the privacy that justified using it. Business infrastructure should inherit Ethereum’s trust model rather than recreate vendor dependence one layer higher, and infrastructure built this way benefits everyone.",
+    "descriptionFull": "Ethereum offers a unique value proposition: infrastructure with guarantees independent from counterparties. Ethereum works predictably, without the need for a vendor to operate, cooperate, or remain benevolent. But apps built on Ethereum often reintroduce those dependencies one layer higher (eg. governance, upgrade authority, relayers, hosted infra).\n\nFor orgs, this is different from an ideological problem. A competitor gaining influence over critical payment infra is counterparty risk. A maintainer team disappearing is continuity risk. An intermediary refusing service is operational risk.\n\nWe can use the walkaway test to evaluate what should still work when these dependencies fail. And recovering funds is table stakes. A shielded system can ensure asset recovery while losing the privacy that made it useful.\n\nBusiness adoption does not require weakening cypherpunk guarantees. In fact, with enough economic importance, I think cypherpunk guarantees will become ordinary infrastructure requirements. We are building systems strong enough for businesses to depend on so that everyone can inherit the same protections.",
+    "stage": "Puttaswamy",
+    "format": "Talk",
+    "startTime": "16:40",
+    "endTime": "17:05",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "ben-gwei"
+      }
+    ]
+  },
+  {
+    "id": "stage-2-harsh-bajpai-zcash",
+    "title": "Zcash: Welcome to encrypted money at planetary scale",
+    "description": "Learn about Zcash, where we are now and where we are headed.",
+    "descriptionFull": "Learn about Zcash, where we are now and where we are headed.",
+    "stage": "Puttaswamy",
+    "format": "Talk",
+    "startTime": "15:00",
+    "endTime": "15:25",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "harsh-bajpai"
+      }
+    ]
+  },
+  {
+    "id": "main-stage-8-isabela-fernandes-x-tor",
+    "title": "Lessons learned from 20 years of Tor",
+    "description": "",
+    "descriptionFull": "",
+    "stage": "Shreya Singhal",
+    "format": "Session",
+    "startTime": "15:00",
+    "endTime": "15:30",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "isabela-fernandes"
+      }
+    ]
+  },
+  {
+    "id": "main-stage-15-ahmed-ghappour-x-flashbots",
+    "title": "The Law at Every Hop: Mapping State Power over Privacy Networks",
+    "description": "Ahmed Ghappour is an Associate Professor of Law at Boston University School of Law, specialising in criminal law, cybersecurity, digital surveillance and national security. His interdisciplinary research examines the intersection of technology, state power and civil liberties, with particular attention to government hacking, digital privacy and the legal implications of emerging technologies. He previously founded the Liberty, Security & Technology Clinic at UC Hastings, providing legal representation in cases involving espionage, computer crime and constitutional rights. Earlier in his career, he represented Guantánamo detainees at Reprieve UK and worked as a computer engineer.",
+    "descriptionFull": "",
+    "stage": "Shreya Singhal",
+    "format": "Session",
+    "startTime": "15:30",
+    "endTime": "16:00",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "ahmed-ghappour"
+      }
+    ]
+  },
+  {
+    "id": "foss-12-p2p-code-collaboration",
+    "title": "Beyond GitHub: Building Open Source on Radicle",
+    "description": "Discover how Radicle provides a sovereign, peer-to-peer home for open source. You'll leave knowing how Radicle works, why it matters, why communities choose it over centralized forges and how to start using it.",
+    "descriptionFull": "2026 is shaping up to be a turning point for code collaboration. As centralized forges struggle under the growing demands of agentic development, more developers are looking beyond the platform model searching for resilience, ownership, and autonomy.\n\nRadicle has emerged as the most widely used decentralized alternative: a sovereign, p2p network for code collaboration built on Git, with more than 20,000 repositories actively hosted across the network.\n\nIn this workshop, we'll introduce Radicle as a permanent home for open source, not only for human developers, but for a new generation of autonomous software agents that need to discover repositories, propose changes and collaborate without relying on a centralized intermediary.\n\nWe'll explore how Radicle works, how developers collaborate on repositories, and what peer-to-peer code infrastructure makes possible for human and agentic workflows.\n\nCome with a laptop and Radicle installed.",
+    "stage": "FOSS Zone",
+    "format": "Workshop",
+    "startTime": "15:00",
+    "endTime": "16:00",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "Daniel-Norman"
+      },
+      {
+        "id": "yorgos-saslis"
+      }
+    ]
+  },
+  {
+    "id": "foss-13-logos",
+    "title": "Intersection of local-first, privacy and web3 with Logos",
+    "description": "In this talk, we explore why local-first software, privacy and web3 are stronger together than apart. Local-first puts data back in the user's custody, privacy keeps it out of reach of surveillance and web3 removes the central servers that can censor or shut you down.",
+    "descriptionFull": "In this talk, we explore why local-first software, privacy and web3 are stronger together than apart. Local-first puts data back in the user's custody, privacy keeps it out of reach of surveillance and web3 removes the central servers that can censor or shut you down.",
+    "stage": "FOSS Zone",
+    "format": "Workshop",
+    "startTime": "16:00",
+    "endTime": "16:30",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "guru"
+      }
+    ]
+  },
+  {
+    "id": "main-stage-16-harry-halpin-x-nym",
+    "title": "Building the Anti-Palantir with NymVPN",
+    "description": "Today, a few large corporations like Palantir are using AI as a mass surveillance machine to create a perfectly controllable 'digital twin' of reality. Learning from cypherpunk history and our own recent lessons building NymVPN, we will sketch an alternative vision for anonymity and freedom beyond blockchains.",
+    "descriptionFull": "Today, a few large corporations like Palantir are using AI as a mass surveillance machine to create a perfectly controllable 'digital twin' of reality. Learning from cypherpunk history and our own recent lessons building NymVPN, we will sketch an alternative vision for anonymity and freedom beyond blockchains.",
+    "stage": "Shreya Singhal",
+    "format": "Session",
+    "startTime": "16:00",
+    "endTime": "16:25",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "harry-halpin"
+      }
+    ]
+  },
+  {
+    "id": "stage-2-18-violet-x-independent-privacy-in-stablecoins",
+    "title": "After Encryption",
+    "description": "The widespread application of encryption and privacy tools to security-critical applications has created a world where governments have started targeting the use of these tools instead of the content of the tools. To respond to this we need to imagine new forms of security. I propose one such tool in the form of textual stenography which allows you to use encryption while appearing to post normal encrypted text.",
+    "descriptionFull": "The widespread application of encryption and privacy tools to security-critical applications has created a world where governments have started targeting the use of these tools instead of the content of the tools. To respond to this we need to imagine new forms of security. I propose one such tool in the form of textual stenography which allows you to use encryption while appearing to post normal encrypted text.",
+    "stage": "Puttaswamy",
+    "format": "Session",
+    "startTime": "15:25",
+    "endTime": "15:50",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "alpeh-v"
+      }
+    ]
+  },
+  {
+    "id": "foss-14-something",
+    "title": "LeakDetect: Measuring Privacy Leakage in Web3 Wallets, Agents and P2P networks",
+    "description": "Privacy-preserving cryptography can protect what is written to a blockchain, but it cannot necessarily protect everything that happens around it. Wallets, applications, P2P networks and autonomous agents continuously generate observable signals that may reveal information through timing, behavior, metadata, execution patterns and communication.\n\nLeakDetect explores this broader privacy problem across Ethereum and privacy-focused systems including Zcash and Tornado Cash, asking a simple but fundamental cypherpunk question: what can an observer infer when the cryptography is working as intended?\n\nIn this 30-minute talk, we will examine how information leakage can emerge across wallets, transactions, network interactions and emerging agentic systems. We will introduce an observability-driven approach to identifying and measuring these signals, including adversarial experimentation, inference techniques and quantitative approaches to privacy leakage.\n\nThe talk will explore how individually innocuous signals can become privacy-sensitive when correlated, and how the rise of autonomous agents introduces new behavioral and communication surfaces that may require entirely new privacy threat models.\n\nRather than treating privacy as binary, LeakDetect asks us to measure privacy under realistic observation:\nWhat does the system reveal, to whom, under which observations, and how much can be inferred?\n\nWe will conclude with open research questions and opportunities for building privacy-preserving wallets, agents and decentralized infrastructure that remain resilient not only to direct attacks, but also to observation, inference and surveillance.",
+    "descriptionFull": "LeakDetect investigates a fundamental cypherpunk question: what can privacy-preserving systems reveal even when their underlying cryptography is working as intended?\n\nThe project focuses on information leakage across Ethereum, Zcash and Tornado Cash, examining not only protocols and transactions, but also the surrounding layers where privacy can unintentionally break down.\nOur research explores leakage in wallets, P2P communication, transaction behaviour, timing, network metadata, RPC/API interactions and autonomous agents. For AI and agentic systems, we are particularly interested in whether an agent’s actions, execution patterns or communication behavior can expose information about users, strategies, identities or intent.\n\nUsing adversarial simulation, observability and machine-learning-assisted inference, LeakDetect aims to identify signals that can be correlated to reconstruct information that users may reasonably expect to remain private.\n\nThe research asks:\nWhat does a privacy-preserving system reveal to an observer, and how much can be inferred from those signals?\n\nRather than assuming privacy is binary, we want to measure leakage quantitatively across different threat models and layers.\n\nThe work will explore reproducible experiments and open benchmarks for comparing privacy leakage across Ethereum and privacy-focused ecosystems such as Zcash and Tornado Cash, while examining the role of wallets and emerging autonomous agents as new privacy attack surfaces.\n\nThe goal is to develop open research tooling, datasets, benchmarks and methodologies that enable privacy researchers, cryptographers, security practitioners and protocol developers to identify and reduce unintended information leakage.\n\nUltimately, LeakDetect moves the conversation from:\n“Is cryptography private?”\nto:\n“Is the entire system, including its wallets, agents, network and observable behaviour, private under realistic observation?”",
+    "stage": "FOSS Zone",
+    "format": "Talk",
+    "startTime": "16:30",
+    "endTime": "17:00",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "many-sheel-gupta"
+      }
+    ]
+  },
+  {
+    "id": "foss-9-stealth-addresses",
+    "title": "Privacy on Chain: What Stealth Addresses Solve",
+    "description": "A practical walkthrough of stealth addresses, ERC-5564 and real-world engineering hurdles, followed by a look at how zero-knowledge proofs and Keystore architectures could improve key rotation and user experience.",
+    "descriptionFull": "A practical, workshop-style technical walkthrough of how stealth addresses work under the hood. We'll break down the cryptographic flow, modern standards like ERC-5564, and the real-world engineering hurdles (fragmentation, UTXO-like selection). We will also look ahead at the future of onchain privacy, exploring how Zero-Knowledge Proofs and Keystore architectures are set to solve key rotation and improve UX, transforming fragmented addresses into a seamless, automated privacy layer for organizations and individuals alike.",
+    "stage": "FOSS Zone",
+    "format": "Workshop",
+    "startTime": "17:00",
+    "endTime": "17:30",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "antonio-seveso"
+      }
+    ]
+  },
+  {
+    "id": "second-future-of-social-media",
+    "title": "Reimagining social media from the margins",
+    "description": "Platforms have been built on extractive logics and wield enormous power with minimal accountability, answerable primarily to shareholders rather than their six billion users. And marginalized communities in the Global Majority, particularly women that are young, trans, queer, disabled or sex working, are disproportionately vulnerable to digital harms yet are unaware that platforms owe them anything or are accountable to them in any way.",
+    "descriptionFull": "In 2025 Point of View set out to reimagine social media through a series of consultations, shifting the focus from what was wrong with social media to what could social media look like if it were designed by us, for us? This talk highlights some of the ideas that came out of this series of consultations in 2025 and a follow-up workshop we did with a small group of experts.",
+    "stage": "Puttaswamy",
+    "format": "Session",
+    "startTime": "14:35",
+    "endTime": "15:00",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "riddhima-sharma"
+      }
+    ]
+  },
+  {
+    "id": "second-leona",
+    "title": "Wilderness and Privacy: When Cybersecurity Fails",
+    "description": "As cyber threats and AI challenge our sense of digital safety, Hioki Leona explores lessons from survival in the wild: understanding our environment, avoiding unnecessary attention and leaving fewer traces. The talk considers how privacy can help us protect ourselves while continuing to live, communicate and thrive.",
+    "descriptionFull": "Law and Society have long provided a sense of safety, allowing us to interact freely without constantly worrying about danger. But as cyber threats grow and bad actors find new ways to use AI, we may need to rethink what it means to be safe in the digital world. In the wild, animals survive by understanding their environment, avoiding unnecessary attention, and leaving as few traces as possible. These ideas may help us rethink privacy in an increasingly connected world.\n\nI will explore how we can adapt to a world where digital security can no longer be taken for granted, and how a new approach to privacy can help us protect ourselves while continuing to live, communicate, and thrive.",
+    "stage": "Puttaswamy",
+    "format": "Session",
+    "startTime": "12:05",
+    "endTime": "12:25",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "hioki-leona"
+      }
+    ]
+  },
+  {
+    "id": "second-shayan",
+    "title": "Mother of All VPNs: The First 9 Months",
+    "description": "Started as a response to the frustration and rage following the massacre in Iran and the internet shutdowns in January 2026. A crazy idea that, once put together, actually started to work. Not just in Iran, but in Myanmar, Russia, and elsewhere. First presented at the Neo-Cypherpunk Congress in Berlin, followed by DappCon. Both were turning points in realizing I might actually be onto something. A full-on developer mode over the summer, building, breaking, fixing, and experimenting. At the Global Gathering summit, seeing people from Tor, OONI, and others so excited to hear more about MoaV was another big moment. Basically, this talk is about the birth and rise of MoaV. The story behind it, what worked, what didn’t, how it’s going, and how I envision it growing from here.",
+    "descriptionFull": "",
+    "stage": "Shreya Singhal",
+    "format": "Session",
+    "startTime": "16:50",
+    "endTime": "17:15",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "shayan-eskandari"
+      }
+    ]
+  },
+  {
+    "id": "second-urbelis",
+    "title": "When the Law Comes Knocking: How to Answer When Nobody's Home",
+    "description": "Data that is never collected can never be compelled by subpoena or any legal process.  It is this principle, not any statute, that is the real privacy law of decentralized systems, and it holds water only if the inability to comply is engineered to be true.",
+    "descriptionFull": "Data that is never collected can never be compelled by subpoena or any legal process.  It is this principle, not any statute, that is the real privacy law of decentralized systems, and it holds water only if the inability to comply is engineered to be true.  The speaker has spent years working with law enforcement from the other side of the table, as the counsel answering subpoenas, police requests, and court orders for the largest onchain naming system.  From that vantage, the talk maps where legal process can affect decentralized networks and projects, where it cannot, and the difference between architecture rather than defiance.   This talk will also make an argument some will call heresy: honest, good-faith engagement with authorities is what keeps that architecture defensible, because courts escalate against evasion, not against inability to comply plainly explained.  I will showcase real cases and requests and illustrate the one thing that destroys credibility and relationships: lying.  Builders leave with a working playbook for collaborating with investigators effectively without compromising the network or its users.",
+    "stage": "Puttaswamy",
+    "format": "Session",
+    "startTime": "12:25",
+    "endTime": "12:45",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "alexander-urbelis"
+      }
+    ]
+  },
+  {
+    "id": "first-danny",
+    "title": "Terminal Values",
+    "description": "What values do we uphold as cypherpunks in 2026? Lessons from a long-lasting activist",
+    "descriptionFull": "Danny spent decade in Electronic Frontier Foundation as an activist, international director, and finally, director of strategy. He was around the first-wave of cypherpunks, seen creation of cryptographic activism. Now it's time to share his vision on cypherpunk values that will work in 2026",
+    "stage": "Shreya Singhal",
+    "format": "Session",
+    "startTime": "17:15",
+    "endTime": "17:30",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "danny-o-brien"
+      }
+    ]
+  },
+  {
+    "id": "second-henning",
+    "title": "The Scene Economy",
+    "description": "The Scene Economy inverts the surveillance business model and funds the new, public privacy infrastructure underneath. It will start with music, because music has bootstrapped every P2P wave so far, this is plausibly the way that privacy infrastructure finally goes mainstream and pays its own way.",
+    "descriptionFull": "The Scene Economy inverts the surveillance business model and funds the new, public privacy infrastructure underneath. It will start with music, because music has bootstrapped every P2P wave so far, this is plausibly the way that privacy infrastructure finally goes mainstream and pays its own way. Where the privacy community has a lot of justified critique, this is a constructive answer for how privacy rails will earn money.",
+    "stage": "Puttaswamy",
+    "format": "Session",
+    "startTime": "11:25",
+    "endTime": "11:45",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "henning-diedrich"
+      },
+      {
+        "id": "alaska"
+      }
+    ]
+  },
+  {
+    "id": "second-first-genz",
+    "title": "What Cypherpunks Can Learn From GenZ?",
+    "description": "A practical walkthrough of stealth addresses, ERC-5564 and real-world engineering hurdles, followed by a look at how zero-knowledge proofs and Keystore architectures could improve key rotation and user experience.",
+    "descriptionFull": "A practical, workshop-style technical walkthrough of how stealth addresses work under the hood. We'll break down the cryptographic flow, modern standards like ERC-5564, and the real-world engineering hurdles (fragmentation, UTXO-like selection). We will also look ahead at the future of onchain privacy, exploring how Zero-Knowledge Proofs and Keystore architectures are set to solve key rotation and improve UX, transforming fragmented addresses into a seamless, automated privacy layer for organizations and individuals alike.",
+    "stage": "Puttaswamy",
+    "format": "Panel",
+    "startTime": "10:20",
+    "endTime": "10:45",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "chandresh"
+      },
+      {
+        "id": "devisha"
+      },
+      {
+        "id": "kashvi"
+      },
+      {
+        "id": "rads"
+      }
+    ]
+  },
+  {
+    "id": "main-stage-19-final-panel-kieran-x-railgun-pg-x-w3pn-mario-havel",
+    "title": "Closing ceremony with digital rights & FOSS advocates",
+    "description": "",
+    "descriptionFull": "",
+    "stage": "Shreya Singhal",
+    "format": "Panel",
+    "startTime": "17:30",
+    "endTime": "18:00",
+    "date": "2026-11-02",
+    "speakers": [
+      {
+        "id": "kieran-mesquita"
+      },
+      {
+        "id": "pg"
+      },
+      {
+        "id": "mario-havel"
+      }
+    ]
+  }
+]
