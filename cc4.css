@@ -138,3 +138,19 @@ a.feature-btn {
     padding: 1.5rem 1rem !important;
   }
 }
+
+/* Tickets heading: display font, wraps instead of overflowing on small screens */
+#tickets .testimonials-title {
+  overflow-wrap: anywhere;
+  font-size: clamp(1.6rem, 6vw, 2.5rem);
+}
+#tickets .testimonials-title span {
+  font-family: inherit;
+  font-weight: inherit;
+}
+
+/* Partner CTA description: larger */
+.cta-partner-description {
+  font-size: 1.5rem !important;
+  max-width: 720px;
+}
