@@ -86,7 +86,7 @@ a.feature-btn {
   display: inline-block;
 }
 
-/* Buttons: one font everywhere (the display face of the page) */
+/* Buttons: one regular font everywhere (DM Sans) */
 .feature-btn,
 .team-badge,
 .cta-partner-badge,
@@ -96,9 +96,10 @@ a.feature-btn {
 .location-cta,
 .story-button,
 #week-roadmap .wr-cta {
-  font-family: "Jana Thork Pro", Georgia, serif !important;
-  font-weight: 700 !important;
-  letter-spacing: 0.04em;
+  font-family: "DM Sans", sans-serif !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em;
+  line-height: 1.3 !important;
 }
 
 /* Translucent boxes: slightly transparent grey for legibility over the pattern */
