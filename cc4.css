@@ -121,3 +121,11 @@ a.feature-btn {
 .testimonial-card:hover {
   background: var(--cc4-panel-hover) !important;
 }
+
+/* Hero: pattern background (same tile as the rest of the page) instead of the photo */
+.hero-container {
+  background-image: none !important;
+}
+.hero-container > .absolute.inset-0 {
+  background: transparent !important;
+}
