@@ -37,13 +37,7 @@ h3,
   font-weight: 700;
 }
 
-/* Hero: tiled pattern comes from body, so drop the old photo and overlay */
-.hero-container {
-  background-image: none !important;
-}
-.hero-container > .absolute.inset-0 {
-  background: transparent !important;
-}
+/* Hero keeps its photo background (img/hero.webp) and dark overlay from index.html */
 .hero-logo {
   width: clamp(280px, 62vw, 760px) !important;
   max-width: none !important;
