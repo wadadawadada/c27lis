@@ -208,3 +208,14 @@ a.feature-btn {
     margin-right: 1rem;
   }
 }
+
+/* Rounded corners for photos and video thumbnails, matching the glass panels */
+#past-talks a.overflow-hidden,
+#about .overflow-hidden,
+.person-item {
+  border-radius: 20px;
+  overflow: hidden;
+}
+img[alt="2027 Theme"] {
+  border-radius: 24px;
+}
