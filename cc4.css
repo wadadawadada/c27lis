@@ -121,15 +121,3 @@ a.feature-btn {
 .testimonial-card:hover {
   background: var(--cc4-panel-hover) !important;
 }
-
-/* Hero: the tile pattern is thrown over the photo */
-.hero-container > .absolute.inset-0 {
-  background: rgba(0, 0, 0, 0.35) !important;
-}
-.hero-container > .absolute.inset-0::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: url("./img/cc4_assets/BG_TILE.png") repeat top left / 246px 246px;
-  opacity: 0.55;
-}
