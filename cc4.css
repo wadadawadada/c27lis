@@ -155,3 +155,35 @@ a.feature-btn {
   font-size: 1.5rem !important;
   max-width: 720px;
 }
+
+/* Glass plates behind text that sits directly on the pattern */
+.cc4-glass {
+  background: var(--cc4-panel);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border-radius: 24px;
+}
+.testimonials-title,
+.cc4-glass-chip,
+#week-roadmap .wr-head,
+.team-member {
+  background: var(--cc4-panel);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+}
+.testimonials-title,
+.cc4-glass-chip,
+#week-roadmap .wr-head {
+  width: fit-content;
+  max-width: calc(100% - 2rem);
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0.6rem 1.5rem;
+}
+#week-roadmap .wr-head {
+  padding: 1.5rem 2rem;
+}
+.team-member {
+  padding: 0.75rem;
+}
