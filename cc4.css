@@ -159,9 +159,17 @@ a.feature-btn {
   flex: 1 1 0;
   text-align: center;
 }
-.cc4-hero-text .hero-tagline + .hero-tagline {
-  border-left: 1px solid rgba(255, 255, 255, 0.5);
-  padding-left: 1.5rem;
+.cc4-hero-text {
+  position: relative;
+}
+.cc4-hero-text::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0.9rem;
+  bottom: 0.9rem;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.5);
 }
 @media (max-width: 768px) {
   .cc4-hero-logo {
@@ -172,12 +180,13 @@ a.feature-btn {
     flex-direction: column;
     gap: 0.75rem;
   }
-  .cc4-hero-text .hero-tagline + .hero-tagline {
-    border-left: 0;
-    border-top: 1px solid rgba(255, 255, 255, 0.5);
-    padding-left: 0;
-    padding-top: 0.75rem;
-    width: 100%;
+  .cc4-hero-text::after {
+    left: 1.25rem;
+    right: 1.25rem;
+    top: 50%;
+    bottom: auto;
+    width: auto;
+    height: 1px;
   }
 }
 
