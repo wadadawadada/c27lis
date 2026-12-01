@@ -1,0 +1,69 @@
+/* Cypherpunk Congress 4 (2027) design layer: loaded after output.css */
+@font-face {
+  font-family: "Jana Thork Pro";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("./img/cc4_assets/JanaThorkPro-Bold.ttf") format("truetype");
+}
+
+:root {
+  --cc4-accent: #6cccdd;
+  --cc4-bg: #333333;
+  --cc4-ink: #1f2324;
+}
+
+html {
+  background-color: var(--cc4-bg);
+}
+
+body {
+  background-color: var(--cc4-bg) !important;
+  background-image: url("./img/cc4_assets/BG_TILE.png") !important;
+  background-size: 246px 246px !important;
+  background-repeat: repeat !important;
+  background-position: top left !important;
+  background-attachment: scroll !important;
+}
+
+/* Display typography */
+h1,
+h2,
+h3,
+.hero-tagline,
+.testimonials-title,
+.team-showcase-title {
+  font-family: "Jana Thork Pro", Georgia, serif !important;
+  font-weight: 700;
+}
+
+/* Hero: tiled pattern comes from body, so drop the old photo and overlay */
+.hero-container {
+  background-image: none !important;
+}
+.hero-container > .absolute.inset-0 {
+  background: transparent !important;
+}
+.hero-logo {
+  width: clamp(280px, 62vw, 760px) !important;
+  max-width: none !important;
+}
+
+/* Accent buttons and badges */
+.feature-btn,
+.team-badge,
+.cta-partner-badge,
+.about-badge {
+  background: var(--cc4-accent) !important;
+  color: var(--cc4-ink) !important;
+  font-weight: 600 !important;
+}
+.feature-btn:hover {
+  background: #8fdcea !important;
+  color: var(--cc4-ink) !important;
+}
+
+/* Theme icons */
+.cc4-icon {
+  background: rgba(0, 0, 0, 0.25);
+}
