@@ -122,10 +122,19 @@ a.feature-btn {
   background: var(--cc4-panel-hover) !important;
 }
 
-/* Hero: pattern background (same tile as the rest of the page) instead of the photo */
-.hero-container {
-  background-image: none !important;
+/* Hero: photo stays; a grey translucent blurred plate sits behind the logo and text */
+.hero-content {
+  background: var(--cc4-panel) !important;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border-radius: 24px;
+  padding: 2.5rem 3rem !important;
+  width: fit-content;
+  max-width: calc(100vw - 2rem);
+  margin: 0 auto;
 }
-.hero-container > .absolute.inset-0 {
-  background: transparent !important;
+@media (max-width: 768px) {
+  .hero-content {
+    padding: 1.5rem 1rem !important;
+  }
 }
