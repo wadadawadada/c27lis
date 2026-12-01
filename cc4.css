@@ -61,3 +61,21 @@ h3,
 .cc4-icon {
   background: rgba(0, 0, 0, 0.25);
 }
+
+/* Skip rendering work for sections that are far outside the viewport */
+.feature-carousel,
+#location,
+#past-talks,
+#feedback,
+section#speakers,
+#community-showcase,
+#partners,
+#previous-events,
+#tickets,
+.team-showcase,
+#volunteer-section,
+#testimonials,
+#week-roadmap {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
+}
