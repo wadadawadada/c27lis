@@ -193,3 +193,18 @@ a.feature-btn {
   line-height: 1.1;
   padding: 0.1rem 1.5rem 1rem;
 }
+
+/* Keep glass text blocks off the neighbouring images */
+.cc4-glass {
+  margin-left: 2rem;
+  margin-right: 2rem;
+}
+#about .cc4-glass {
+  max-width: 640px;
+}
+@media (max-width: 767px) {
+  .cc4-glass {
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+}
