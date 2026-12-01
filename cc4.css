@@ -79,3 +79,10 @@ section#speakers,
   content-visibility: auto;
   contain-intrinsic-size: auto 900px;
 }
+
+/* Inline link badges overflow their line box; make them blocks so content-visibility does not clip them */
+a.cta-partner-badge,
+a.team-badge,
+a.feature-btn {
+  display: inline-block;
+}
