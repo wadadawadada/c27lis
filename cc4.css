@@ -50,7 +50,6 @@ h3,
 .about-badge {
   background: var(--cc4-accent) !important;
   color: var(--cc4-ink) !important;
-  font-weight: 600 !important;
 }
 .feature-btn:hover {
   background: #8fdcea !important;
@@ -85,4 +84,52 @@ a.cta-partner-badge,
 a.team-badge,
 a.feature-btn {
   display: inline-block;
+}
+
+/* Buttons: one font everywhere (the display face of the page) */
+.feature-btn,
+.team-badge,
+.cta-partner-badge,
+.cta-partner-btn,
+.about-badge,
+.nav-button-minimal,
+.location-cta,
+.story-button,
+#week-roadmap .wr-cta {
+  font-family: "Jana Thork Pro", Georgia, serif !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em;
+}
+
+/* Translucent boxes: slightly transparent grey for legibility over the pattern */
+:root {
+  --cc4-panel: rgba(52, 56, 56, 0.88);
+  --cc4-panel-hover: rgba(68, 73, 73, 0.92);
+}
+.bg-white\/\[0\.07\],
+.bg-white\/7,
+.testimonial-card,
+.location-card,
+.faq-item,
+.community-person-card,
+#week-roadmap .wr-card {
+  background: var(--cc4-panel) !important;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+.hover\:bg-white\/10:hover,
+.testimonial-card:hover {
+  background: var(--cc4-panel-hover) !important;
+}
+
+/* Hero: the tile pattern is thrown over the photo */
+.hero-container > .absolute.inset-0 {
+  background: rgba(0, 0, 0, 0.35) !important;
+}
+.hero-container > .absolute.inset-0::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("./img/cc4_assets/BG_TILE.png") repeat top left / 246px 246px;
+  opacity: 0.55;
 }
