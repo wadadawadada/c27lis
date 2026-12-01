@@ -123,20 +123,35 @@ a.feature-btn {
   background: var(--cc4-panel-hover) !important;
 }
 
-/* Hero: photo stays; a grey translucent blurred plate sits behind the logo and text */
+/* Hero: photo stays; the logo and the text sit on two separate glass plates */
 .hero-content {
-  background: var(--cc4-panel) !important;
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
-  border-radius: 24px;
-  padding: 2.5rem 3rem !important;
+  gap: 1.25rem !important;
+  padding: 2rem 1rem !important;
+}
+.cc4-hero-logo,
+.cc4-hero-text {
+  margin: 0 auto !important;
   width: fit-content;
   max-width: calc(100vw - 2rem);
-  margin: 0 auto;
+}
+.cc4-hero-logo {
+  padding: 1.75rem 2.25rem;
+}
+.cc4-hero-logo .hero-logo {
+  max-width: 100% !important;
+}
+.cc4-hero-text {
+  padding: 1rem 2.5rem;
+}
+.cc4-hero-text .hero-tagline {
+  margin: 0.25rem 0;
 }
 @media (max-width: 768px) {
-  .hero-content {
-    padding: 1.5rem 1rem !important;
+  .cc4-hero-logo {
+    padding: 1.25rem 1rem;
+  }
+  .cc4-hero-text {
+    padding: 0.75rem 1.25rem;
   }
 }
 
@@ -218,4 +233,20 @@ a.feature-btn {
 }
 img[alt="2027 Theme"] {
   border-radius: 24px;
+}
+
+/* Thin white border on all glass boxes */
+.bg-white\/\[0\.07\],
+.bg-white\/7,
+.testimonial-card,
+.location-card,
+.faq-item,
+.community-person-card,
+#week-roadmap .wr-card,
+.cc4-glass,
+.cc4-glass-chip,
+.testimonials-title,
+#week-roadmap .wr-head,
+.team-member {
+  border: 1px solid rgba(255, 255, 255, 0.6) !important;
 }
