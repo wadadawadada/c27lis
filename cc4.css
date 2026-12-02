@@ -437,3 +437,12 @@ img[alt="2027 Theme"] {
 .cc4-plate-group > .testimonials-title {
   margin-bottom: 1.25rem !important;
 }
+
+/* Testimonial author role: readable on the grey panels (was dark navy-grey) */
+.testimonial-card .author-title {
+  color: var(--cc4-accent) !important;
+  font-weight: 400;
+}
+.testimonial-card .author-avatar {
+  border-color: var(--cc4-accent);
+}
