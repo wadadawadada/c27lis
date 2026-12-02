@@ -290,3 +290,8 @@ img[alt="2027 Theme"] {
 [data-cc4-hidden] {
   display: none !important;
 }
+
+/* Space between the theme title and its subtitle */
+.cc4-glass h2 + h5 {
+  margin-top: 1.5rem;
+}
