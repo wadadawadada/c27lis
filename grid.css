@@ -128,3 +128,23 @@ div:has(> div > img[alt="2027 Theme"]) {
   padding-left: 0 !important;
   padding-right: 0 !important;
 }
+
+/*
+ * These two sections clip their content (content-visibility), so they must be
+ * at least as wide as the column inside them.
+ */
+#volunteer-section,
+#previous-events {
+  box-sizing: border-box !important;
+  width: var(--grid-width) !important;
+  max-width: none !important;
+  margin-left: calc(50% - var(--grid-width) / 2) !important;
+  margin-right: calc(50% - var(--grid-width) / 2) !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* Text inside the photo cards */
+.person-item .pb-4.px-4 {
+  padding: 0 1.25rem 1.25rem;
+}
