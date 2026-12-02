@@ -564,3 +564,12 @@ span.team-badge:hover {
 #volunteer-section {
   padding-top: 1rem;
 }
+
+/* Menu hover in the same light blue as the buttons */
+a.nav-link-minimal:hover,
+a.nav-link-minimal:focus-visible {
+  color: var(--cc4-accent) !important;
+}
+a.nav-link-minimal::after {
+  background: var(--cc4-accent) !important;
+}
