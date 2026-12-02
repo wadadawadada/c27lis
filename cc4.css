@@ -603,13 +603,13 @@ a.nav-link-minimal::after {
   }
 }
 
-/* Team cards: names always take two lines of height so the @handle labels line up */
+/* Team cards: names always take three lines of height so the @handle labels line up */
 .team-member .team-name {
   display: flex;
   align-items: center;
   justify-content: center;
   line-height: 1.25;
-  min-height: 2.5em;
+  min-height: 3.75em; /* three lines */
   text-align: center;
 }
 .team-member .team-name {
