@@ -370,3 +370,38 @@ img[alt="2027 Theme"] {
 #previous-events .testimonials-title {
   margin-bottom: 2rem;
 }
+
+/*
+ * One glass look for every panel that sits on the pattern. The blur is baked into
+ * BG_TILE_BLUR.png because browsers do not apply backdrop-filter reliably far down
+ * the page. The hero plates sit on a photo and keep backdrop-filter.
+ */
+.bg-white\/\[0\.07\],
+.bg-white\/7,
+.testimonial-card,
+.location-card,
+.faq-item,
+.community-person-card,
+.cc4-glass:not(.cc4-hero-logo):not(.cc4-hero-text),
+.cc4-glass-chip,
+.testimonials-title,
+.team-member,
+.team-showcase-title,
+.community-subtitle,
+.cta-partner-description,
+#week-roadmap .wr-head,
+#week-roadmap .wr-card,
+#community-showcase .community-carousel-wrap {
+  background: linear-gradient(var(--cc4-panel), var(--cc4-panel)),
+    url("./img/cc4_assets/BG_TILE_BLUR.png") repeat top left / 246px 246px !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+.hover\:bg-white\/10:hover,
+.testimonial-card:hover {
+  background: linear-gradient(var(--cc4-panel-hover), var(--cc4-panel-hover)),
+    url("./img/cc4_assets/BG_TILE_BLUR.png") repeat top left / 246px 246px !important;
+}
+#community-showcase .community-carousel-wrap {
+  border: 1px solid rgba(255, 255, 255, 0.6) !important;
+}
