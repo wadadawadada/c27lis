@@ -343,3 +343,22 @@ img[alt="2027 Theme"] {
 #community-showcase .community-explore:hover {
   background: #8fdcea !important;
 }
+
+/* Pill buttons share one size */
+.feature-btn,
+.team-badge,
+.cta-partner-badge,
+.about-badge {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: fit-content;
+  min-width: 15rem;
+  min-height: 3rem;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding: 0.5rem 1.75rem !important;
+  border-radius: 999px !important;
+  font-size: 1rem !important;
+}
