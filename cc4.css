@@ -311,3 +311,13 @@ img[alt="2027 Theme"] {
   margin-right: auto !important;
   padding: 0.6rem 1.5rem !important;
 }
+
+/* Partner call to action stays on one line on wide screens */
+.cta-partner-description {
+  max-width: 100% !important;
+}
+@media (min-width: 900px) {
+  .cta-partner-description {
+    white-space: nowrap;
+  }
+}
