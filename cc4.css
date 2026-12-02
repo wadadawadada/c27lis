@@ -559,3 +559,8 @@ span.team-badge:hover {
     transform: none;
   }
 }
+
+/* Room for the button hover lift: content-visibility clips anything outside the section */
+#volunteer-section {
+  padding-top: 1rem;
+}
