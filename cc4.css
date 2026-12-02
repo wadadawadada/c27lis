@@ -331,3 +331,15 @@ img[alt="2027 Theme"] {
     white-space: nowrap;
   }
 }
+
+/* "Join the Community" bar: solid accent button instead of a see-through outline */
+#community-showcase .community-explore {
+  background: var(--cc4-accent) !important;
+  color: var(--cc4-ink) !important;
+  border: 1px solid var(--cc4-accent) !important;
+  font-family: "DM Sans", sans-serif !important;
+  font-weight: 600 !important;
+}
+#community-showcase .community-explore:hover {
+  background: #8fdcea !important;
+}
