@@ -286,7 +286,7 @@ img[alt="2027 Theme"] {
   border: 1px solid rgba(255, 255, 255, 0.6) !important;
 }
 
-/* Temporarily hidden blocks: remove the data-hidden attribute in index.html to show one again */
-[data-hidden] {
+/* Temporarily hidden blocks: remove the data-cc4-hidden attribute in index.html to show one again */
+[data-cc4-hidden] {
   display: none !important;
 }
