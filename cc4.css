@@ -469,3 +469,10 @@ img[alt="2027 Theme"] {
   background: #8fdcea;
   color: var(--cc4-ink);
 }
+
+/* Community cards stand on their own: no outer panel around the carousel */
+#community-showcase .community-carousel-wrap {
+  background: none !important;
+  border: 0 !important;
+  padding: 0;
+}
