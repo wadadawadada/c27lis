@@ -573,3 +573,32 @@ a.nav-link-minimal:focus-visible {
 a.nav-link-minimal::after {
   background: var(--cc4-accent) !important;
 }
+
+/* Theme block on phones and tablets: image and plate share the same width and do not overlap */
+@media (max-width: 1023px) {
+  div:has(> img[alt="2027 Theme"]) {
+    box-sizing: border-box;
+    padding: 0 1rem;
+  }
+  .cc4-glass.w-full {
+    box-sizing: border-box;
+    width: calc(100% - 2rem) !important;
+    margin: 1rem 1rem 0 !important;
+    padding: 2rem 1.25rem !important;
+    gap: 1.25rem !important;
+  }
+}
+@media (max-width: 1023px) {
+  /* use the full available width and show the whole slide without cropping */
+  div:has(> img[alt="2027 Theme"]) {
+    padding: 0;
+    aspect-ratio: auto !important;
+  }
+  img[alt="2027 Theme"] {
+    height: auto !important;
+  }
+  .cc4-glass.w-full {
+    width: 100% !important;
+    margin: 1rem 0 0 !important;
+  }
+}
