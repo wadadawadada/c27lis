@@ -602,3 +602,16 @@ a.nav-link-minimal::after {
     margin: 1rem 0 0 !important;
   }
 }
+
+/* Team cards: names always take two lines of height so the @handle labels line up */
+.team-member .team-name {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.25;
+  min-height: 2.5em;
+  text-align: center;
+}
+.team-member .team-name {
+  margin-bottom: 0.75rem;
+}
