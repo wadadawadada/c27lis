@@ -512,3 +512,50 @@ img[alt="2027 Theme"] {
 #community-showcase .community-explore {
   border-radius: 999px !important;
 }
+
+/* Button hover: a small lift, a soft accent glow and a lighter fill. Only for clickable elements. */
+a.feature-btn,
+a.team-badge,
+a.cta-partner-badge,
+#testimonials-show-more-btn,
+#community-showcase .community-explore {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease !important;
+}
+a.feature-btn:hover,
+a.team-badge:hover,
+a.cta-partner-badge:hover,
+#testimonials-show-more-btn:hover,
+#community-showcase .community-explore:hover,
+a.feature-btn:focus-visible,
+a.team-badge:focus-visible,
+a.cta-partner-badge:focus-visible,
+#testimonials-show-more-btn:focus-visible,
+#community-showcase .community-explore:focus-visible {
+  background: #8fdcea !important;
+  color: var(--cc4-ink) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 0 0 4px rgba(108, 204, 221, 0.25), 0 10px 24px rgba(0, 0, 0, 0.35) !important;
+}
+a.feature-btn:active,
+a.team-badge:active,
+a.cta-partner-badge:active,
+#testimonials-show-more-btn:active,
+#community-showcase .community-explore:active {
+  transform: translateY(0);
+  box-shadow: 0 0 0 3px rgba(108, 204, 221, 0.25), 0 4px 10px rgba(0, 0, 0, 0.35) !important;
+}
+/* Placeholders such as "Registration opens soon" are not clickable */
+span.feature-btn:hover,
+span.team-badge:hover {
+  background: var(--cc4-accent) !important;
+  cursor: default;
+}
+@media (prefers-reduced-motion: reduce) {
+  a.feature-btn:hover,
+  a.team-badge:hover,
+  a.cta-partner-badge:hover,
+  #testimonials-show-more-btn:hover,
+  #community-showcase .community-explore:hover {
+    transform: none;
+  }
+}
