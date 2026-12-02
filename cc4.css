@@ -476,3 +476,15 @@ img[alt="2027 Theme"] {
   border: 0 !important;
   padding: 0;
 }
+
+/* Volunteer call to action: intro, button and note share one plate */
+.cc4-apply {
+  padding: 1.5rem 2rem !important;
+}
+.cc4-apply > .cc4-glass-chip {
+  margin: 0 auto !important;
+}
+.cc4-apply > .team-badge {
+  margin-top: 1.25rem;
+  margin-bottom: 1rem !important;
+}
