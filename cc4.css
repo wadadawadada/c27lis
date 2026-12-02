@@ -488,3 +488,22 @@ img[alt="2027 Theme"] {
   margin-top: 1.25rem;
   margin-bottom: 1rem !important;
 }
+
+/* Small label above a heading: plain accent text, not a button */
+.cc4-kicker {
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--cc4-accent);
+  padding-top: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+.testimonials-header.cc4-plate-group > .testimonials-title {
+  margin-bottom: 0 !important;
+}
+.testimonials-header.cc4-plate-group {
+  margin-bottom: 2.5rem !important;
+}
