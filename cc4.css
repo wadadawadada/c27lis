@@ -446,3 +446,26 @@ img[alt="2027 Theme"] {
 .testimonial-card .author-avatar {
   border-color: var(--cc4-accent);
 }
+
+/* "Show More" uses the same pill style as the other buttons */
+#testimonials-show-more-btn {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  min-width: 15rem;
+  min-height: 3rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0.5rem 1.75rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--cc4-accent);
+  color: var(--cc4-ink);
+  font-size: 1rem;
+  cursor: pointer;
+}
+#testimonials-show-more-btn:hover {
+  background: #8fdcea;
+  color: var(--cc4-ink);
+}
