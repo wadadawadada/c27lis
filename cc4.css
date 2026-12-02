@@ -321,3 +321,13 @@ img[alt="2027 Theme"] {
     white-space: nowrap;
   }
 }
+
+/* Community intro: one line on wide screens (overrides the 42rem limit set in index.html) */
+#community-showcase .community-subtitle {
+  max-width: 100% !important;
+}
+@media (min-width: 1100px) {
+  #community-showcase .community-subtitle {
+    white-space: nowrap;
+  }
+}
