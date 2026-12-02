@@ -295,3 +295,19 @@ img[alt="2027 Theme"] {
 .cc4-glass h2 + h5 {
   margin-top: 1.5rem;
 }
+
+/* More loose text on the pattern: give it the same glass plate */
+.community-subtitle,
+.cta-partner-description,
+.team-showcase-title {
+  background: var(--cc4-panel);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.6) !important;
+  border-radius: 20px;
+  width: fit-content;
+  max-width: calc(100% - 2rem);
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding: 0.6rem 1.5rem !important;
+}
