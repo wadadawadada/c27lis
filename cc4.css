@@ -507,3 +507,8 @@ img[alt="2027 Theme"] {
 .testimonials-header.cc4-plate-group {
   margin-bottom: 2.5rem !important;
 }
+
+/* Fully rounded, like the other buttons */
+#community-showcase .community-explore {
+  border-radius: 999px !important;
+}
