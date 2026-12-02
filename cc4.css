@@ -362,3 +362,11 @@ img[alt="2027 Theme"] {
   border-radius: 999px !important;
   font-size: 1rem !important;
 }
+
+/* More space above the past events block (and under its title) */
+#previous-events {
+  margin-top: 7rem !important;
+}
+#previous-events .testimonials-title {
+  margin-bottom: 2rem;
+}
